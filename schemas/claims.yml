@@ -1,0 +1,23 @@
+dataset: claims
+
+columns:
+  claim_id:
+    type: string
+    nullable: false
+
+  policy_id:
+    type: string
+    nullable: false
+
+  claim_date:
+    type: date
+    nullable: false
+
+  claim_amount_usd:
+    type: float
+    nullable: false
+    min: 0
+
+  status:
+    type: string
+    nullable: true

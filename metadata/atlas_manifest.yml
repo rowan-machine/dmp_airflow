@@ -1,0 +1,31 @@
+database:
+  name: warehouse
+  qualifiedName: warehouse@postgres
+  type: hive_db
+  owner: data_eng
+
+table:
+  name: fact_policies
+  qualifiedName: warehouse.fact_policies@postgres
+  type: hive_table
+  owner: data_eng
+  columns:
+    - name: policy_id
+      type: string
+    - name: customer
+      type: string
+    - name: line_of_business
+      type: string
+    - name: effective_date
+      type: date
+    - name: premium_usd
+      type: double
+
+process:
+  name: policies_etl
+  qualifiedName: policies_etl@airflow
+  owner: data_eng
+  inputs:
+    - raw_policies_json
+  outputs:
+    - warehouse.fact_policies

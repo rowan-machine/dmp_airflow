@@ -1,0 +1,26 @@
+dataset: policies
+
+columns:
+  policy_id:
+    type: string
+    nullable: false
+
+  customer:
+    type: string
+    nullable: false
+
+  line_of_business:
+    type: string
+    nullable: false
+
+  effective_date:
+    type: date
+    nullable: false
+
+  premium_usd:
+    type: float
+    nullable: false
+    min: 0
+
+primary_key:
+  - policy_id

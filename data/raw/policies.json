@@ -1,0 +1,16 @@
+[
+  {
+    "policy_id": "P001",
+    "customer": "Acme Corp",
+    "premium_usd": 125000,
+    "effective_date": "2024-01-01",
+    "line_of_business": "stop_loss"
+  },
+  {
+    "policy_id": "P002",
+    "customer": "Globex",
+    "premium_usd": 98000,
+    "effective_date": "2024-02-01",
+    "line_of_business": "rx"
+  }
+]

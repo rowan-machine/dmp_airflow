@@ -1,0 +1,16 @@
+[
+  {
+    "claim_id": "C1001",
+    "policy_id": "P1",
+    "claim_date": "2024-02-15",
+    "claim_amount_usd": "25000",
+    "status": "approved"
+  },
+  {
+    "claim_id": "C1002",
+    "policy_id": "P1",
+    "claim_date": "2024-03-01",
+    "claim_amount_usd": "12000",
+    "status": "pending"
+  }
+]

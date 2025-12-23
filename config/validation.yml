@@ -1,0 +1,5 @@
+policies:
+  expected_count: 2
+
+claims:
+  expected_count: 2

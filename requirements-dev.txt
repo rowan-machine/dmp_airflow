@@ -1,0 +1,22 @@
+# Core data
+pandas>=2.0
+python-dateutil
+
+# Database (binary, no compilation)
+psycopg2-binary>=2.9.9
+sqlalchemy>=1.4,<2.0
+
+# Validation & config
+pyyaml
+great-expectations==0.17.23
+
+# Testing
+pytest
+
+# Local analysis / notebooks
+jupyter
+notebook
+ipykernel
+
+# Optional but useful
+python-dotenv
